@@ -12,6 +12,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@wordpress/scripts": "^25.1.0"
+    "@wordpress/scripts": "^32.2.0"
   }
 }
